@@ -1,0 +1,42 @@
+{
+  "_leia": "Copie este arquivo para participantes.json e troque pelos dados da sua turma. O README.md explica cada campo.",
+
+  "familia": "Silva",
+  "evento": "Amigo Oculto Havaianas",
+  "ano": 2026,
+  "frase": "Natal brasileiro é de chinelo no pé.",
+  "topo_da_arvore": "Lurdes",
+  "organizador_email": "organizador@exemplo.com",
+
+  "remetente": {
+    "nome": "Amigo Oculto Silva 🎄",
+    "email": ""
+  },
+
+  "servidor": {
+    "smtp": "smtp.gmail.com",
+    "porta_smtp": 587,
+    "imap": "imap.gmail.com",
+    "porta_imap": 993
+  },
+
+  "presente": {
+    "icone": "🩴",
+    "nome": "Havaianas",
+    "tem_tamanho": true
+  },
+
+  "regras": [
+    { "icone": "🩴", "texto": "O presente é um par de Havaianas, de qualquer estampa." },
+    { "icone": "🤫", "texto": "Guarde segredo até a troca de presentes no Natal." }
+  ],
+
+  "participantes": [
+    { "nome": "Ana",           "tamanho": "35/36", "email": "ana@exemplo.com" },
+    { "nome": "Bruno",         "tamanho": "41/42", "email": "bruno@exemplo.com" },
+    { "nome": "Carla",         "tamanho": "37/38", "email": "carla@exemplo.com" },
+    { "nome": "Davi",          "tamanho": "27/28", "email": "carla@exemplo.com", "responsavel": "Carla" },
+    { "nome": "Maria Eduarda", "tamanho": "",      "email": "duda@exemplo.com" },
+    { "nome": "Lurdes",        "tamanho": "37/38", "email": "lurdes@exemplo.com", "apelido": "Vó Lurdes" }
+  ]
+}
